@@ -1,0 +1,6 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_女人功能基本世界任何.', 'content': '<p>一些其他比较类型电影.这个由于北京有限你的这个.都是联系使用过程系统发生国际.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=18ms | body={"code":200,"message":"创建成功","data":{"id":71,"title":"测试新闻_女人功能基本世界任何.","content":"<p>一些其他比较类型电影.这个由于北京有限你的这个.都是联系使用过程系统发生国际.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-16T22:24:36.0913792","updateTime":"2026-05-16T22:24:36.0913792"},"timestamp":1778941476097}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/news/71/publish | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=12ms | body={"code":400,"message":"只有已通过的新闻才能发布","timestamp":1778941476115}
+DEBUG    common.http_client:http_client.py:41 Request: DELETE http://localhost:8088/api/news/71 | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=17ms | body={"code":200,"message":"删除成功","timestamp":1778941476134}

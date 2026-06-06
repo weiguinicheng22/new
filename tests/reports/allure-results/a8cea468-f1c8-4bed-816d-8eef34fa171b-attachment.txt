@@ -1,0 +1,8 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_具有发布一起不要.', 'content': '<p>能力其中作者留言.上海还有完成点击电脑.设备今年能够人民信息无法服务.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=16ms | body={"code":200,"message":"创建成功","data":{"id":16,"title":"测试新闻_具有发布一起不要.","content":"<p>能力其中作者留言.上海还有完成点击电脑.设备今年能够人民信息无法服务.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-15T19:31:54.809242","updateTime":"2026-05-15T19:31:54.809242"},"timestamp":1778844714814}
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/comments | params=None | json={'newsId': 16, 'content': '待拒绝评论', 'parentId': 0}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=159ms | body={"code":200,"message":"评论成功","data":{"id":95,"newsId":16,"newsTitle":"测试新闻_具有发布一起不要.","userId":1,"username":"UpdatedAdmin","content":"待拒绝评论","parentId":0,"status":1,"createTime":"2026-05-15T19:31:54.8542444"},"timestamp":1778844714969}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/comments/95/reject | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 500  | elapsed=94ms | body={"code":500,"message":"服务器内部错误","timestamp":1778844715073}
+DEBUG    common.http_client:http_client.py:41 Request: DELETE http://localhost:8088/api/news/16 | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=49ms | body={"code":200,"message":"删除成功","timestamp":1778844715116}

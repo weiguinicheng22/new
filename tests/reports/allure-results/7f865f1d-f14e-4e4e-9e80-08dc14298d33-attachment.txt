@@ -1,0 +1,4 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/categories | params=None | json={'name': '分类_j6ap', 'description': 'Description for 分类_j6ap', 'parentId': 0, 'sortOrder': 0, 'status': 1}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=14ms | body={"code":200,"message":"创建成功","data":{"id":33,"name":"分类_j6ap","description":"Description for 分类_j6ap","parentId":0,"sortOrder":0,"status":1,"createTime":"2026-05-15T17:00:33.7447268"},"timestamp":1778835633748}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/categories/33 | params=None | json={'name': '分类_6j43'}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=16ms | body={"code":200,"message":"更新成功","data":{"id":33,"name":"分类_6j43","description":"Description for 分类_j6ap","parentId":0,"sortOrder":0,"status":1,"createTime":"2026-05-15T17:00:34"},"timestamp":1778835633764}

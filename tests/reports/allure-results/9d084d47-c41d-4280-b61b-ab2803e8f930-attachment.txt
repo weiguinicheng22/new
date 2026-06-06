@@ -1,0 +1,2 @@
+DEBUG    common.http_client:http_client.py:41 Request: GET http://localhost:8088/api/users/1 | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=14ms | body={"code":200,"message":"success","data":{"id":1,"username":"admin","nickname":"超级管理员","email":"admin@news.com","avatar":"/upload/2026/05/14/7bb212ce.png","status":1,"roles":["super_admin"],"roleIds":[1],"createTime":"2026-05-13T10:25:03","updateTime":"2026-05-13T10:25:03"},"timestamp":1778835591288}

@@ -1,0 +1,2 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/categories | params=None | json={'name': '分类_35oq', 'description': 'Description for 分类_35oq', 'parentId': 0, 'sortOrder': 0, 'status': 1}
+DEBUG    common.http_client:http_client.py:47 Response: 403  | elapsed=3ms | body=

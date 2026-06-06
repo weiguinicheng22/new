@@ -1,0 +1,4 @@
+2026-05-15 18:50:14 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/categories | params=None | json={'name': '分类_yf6k', 'description': 'Description for 分类_yf6k', 'parentId': 0, 'sortOrder': 0, 'status': 1}
+2026-05-15 18:50:14 [DEBUG] common.http_client: Response: 200  | elapsed=14ms | body={"code":200,"message":"创建成功","data":{"id":142,"name":"分类_yf6k","description":"Description for 分类_yf6k","parentId":0,"sortOrder":0,"status":1,"createTime":"2026-05-15T18:50:14.6529303"},"timestamp":1778842214657}
+2026-05-15 18:50:14 [DEBUG] common.http_client: Request: DELETE http://localhost:8088/api/categories/142 | params=None | json=None
+2026-05-15 18:50:14 [DEBUG] common.http_client: Response: 200  | elapsed=14ms | body={"code":200,"message":"删除成功","timestamp":1778842214673}

@@ -1,0 +1,6 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/auth/register | params=None | json={'username': 'test_user_d3qrmh', 'password': 'test123456', 'nickname': 'test_user_d3qrmh', 'email': 'test_user_d3qrmh@test.com', 'phone': '13800000001'}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=122ms | body={"code":200,"message":"注册成功","timestamp":1778941649270}
+DEBUG    common.http_client:http_client.py:41 Request: GET http://localhost:8088/api/users | params={'page': 1, 'pageSize': 10, 'keyword': 'test_user_d3qrmh'} | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=12ms | body={"code":200,"message":"success","data":{"records":[{"id":28,"username":"test_user_d3qrmh","nickname":"test_user_d3qrmh","email":"test_user_d3qrmh@test.com","phone":"13800000001","status":1,"roles":[],"roleIds":[],"createTime":"2026-05-16T22:27:29","updateTime":"2026-05-16T22:27:29"}],"total":1,"page":1,"pageSize":10,"pages":1},"timestamp":1778941649290}
+DEBUG    common.http_client:http_client.py:41 Request: DELETE http://localhost:8088/api/users/28 | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=13ms | body={"code":200,"message":"删除成功","timestamp":1778941649302}

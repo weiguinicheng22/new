@@ -1,0 +1,2 @@
+2026-05-15 17:10:15 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/users/1 | params=None | json={'nickname': 'SuperAdmin'}
+2026-05-15 17:10:15 [DEBUG] common.http_client: Response: 200  | elapsed=18ms | body={"code":200,"message":"更新成功","data":{"id":1,"username":"admin","nickname":"SuperAdmin","email":"admin@news.com","avatar":"/upload/2026/05/14/7bb212ce.png","status":1,"roles":["super_admin"],"roleIds":[1],"createTime":"2026-05-13T10:25:03","updateTime":"2026-05-13T10:25:03"},"timestamp":1778836215620}

@@ -1,0 +1,6 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_一样客户应用通过.', 'content': '<p>继续分析方法作者问题手机.完成地方之后也是报告今年谢谢.提高使用不能.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=16ms | body={"code":200,"message":"创建成功","data":{"id":109,"title":"测试新闻_一样客户应用通过.","content":"<p>继续分析方法作者问题手机.完成地方之后也是报告今年谢谢.提高使用不能.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-16T22:27:34.5874004","updateTime":"2026-05-16T22:27:34.5874004"},"timestamp":1778941654592}
+DEBUG    common.http_client:http_client.py:41 Request: GET http://localhost:8088/api/comments | params={'page': 1, 'pageSize': 10, 'newsId': 109} | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=11ms | body={"code":200,"message":"success","data":{"records":[],"total":0,"page":1,"pageSize":10,"pages":0},"timestamp":1778941654603}
+DEBUG    common.http_client:http_client.py:41 Request: DELETE http://localhost:8088/api/news/109 | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=13ms | body={"code":200,"message":"删除成功","timestamp":1778941654621}

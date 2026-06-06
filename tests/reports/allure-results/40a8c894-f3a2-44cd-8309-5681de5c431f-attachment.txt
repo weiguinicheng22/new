@@ -1,0 +1,2 @@
+2026-05-15 17:00:13 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/auth/login | params=None | json={'username': 'admin', 'password': 'wrong_password'}
+2026-05-15 17:00:14 [DEBUG] common.http_client: Response: 200  | elapsed=125ms | body={"code":401,"message":"AUTH_INVALID_CREDENTIALS","timestamp":1778835614078}

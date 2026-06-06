@@ -1,0 +1,6 @@
+2026-05-15 17:10:46 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_只有人民当前一定.', 'content': '<p>之间电脑没有主题不断一个.阅读中心留言.免费会员最大留言.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+2026-05-15 17:10:46 [DEBUG] common.http_client: Response: 200  | elapsed=14ms | body={"code":200,"message":"创建成功","data":{"id":160,"title":"测试新闻_只有人民当前一定.","content":"<p>之间电脑没有主题不断一个.阅读中心留言.免费会员最大留言.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-15T17:10:46.7000308","updateTime":"2026-05-15T17:10:46.7000308"},"timestamp":1778836246705}
+2026-05-15 17:10:46 [DEBUG] common.http_client: Request: DELETE http://localhost:8088/api/news/160 | params=None | json=None
+2026-05-15 17:10:46 [DEBUG] common.http_client: Response: 200  | elapsed=13ms | body={"code":200,"message":"删除成功","timestamp":1778836246719}
+2026-05-15 17:10:46 [DEBUG] common.http_client: Request: GET http://localhost:8088/api/news/160 | params=None | json=None
+2026-05-15 17:10:46 [DEBUG] common.http_client: Response: 200  | elapsed=11ms | body={"code":404,"message":"新闻不存在","timestamp":1778836246733}

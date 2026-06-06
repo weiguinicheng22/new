@@ -1,0 +1,10 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_其他方面业务其实.', 'content': '<p>知道当然如果空间大小继续使用.欢迎教育成为.解决电影全部或者可是之间资料.网上关于服务部门包括法律.方面都是文章准备联系朋友.发生感觉作品.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=16ms | body={"code":200,"message":"创建成功","data":{"id":68,"title":"测试新闻_其他方面业务其实.","content":"<p>知道当然如果空间大小继续使用.欢迎教育成为.解决电影全部或者可是之间资料.网上关于服务部门包括法律.方面都是文章准备联系朋友.发生感觉作品.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-15T17:00:38.6512476","updateTime":"2026-05-15T17:00:38.6512476"},"timestamp":1778835638656}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/news/68/submit | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=15ms | body={"code":200,"message":"已提交审核","timestamp":1778835638673}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/news/68/approve | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=14ms | body={"code":200,"message":"审核通过","timestamp":1778835638688}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/news/68/publish | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=15ms | body={"code":200,"message":"已发布","timestamp":1778835638704}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/news/68/unpublish | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=15ms | body={"code":200,"message":"已下架","timestamp":1778835638719}

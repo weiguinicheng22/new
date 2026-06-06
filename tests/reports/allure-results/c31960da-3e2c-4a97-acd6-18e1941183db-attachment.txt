@@ -1,0 +1,2 @@
+2026-05-15 16:58:11 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_就是控制如何完成中国.', 'content': '<p>日期一次学习或者结果觉得.自己处理对于研究特别由于方式教育.通过不能工具标准.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+2026-05-15 16:58:11 [DEBUG] common.http_client: Response: 403  | elapsed=2ms | body=

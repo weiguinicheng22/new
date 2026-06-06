@@ -1,0 +1,6 @@
+2026-05-15 18:52:29 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/categories | params=None | json={'name': '分类_cupj', 'description': 'Description for 分类_cupj', 'parentId': 0, 'sortOrder': 0, 'status': 1}
+2026-05-15 18:52:29 [DEBUG] common.http_client: Response: 200  | elapsed=14ms | body={"code":200,"message":"创建成功","data":{"id":167,"name":"分类_cupj","description":"Description for 分类_cupj","parentId":0,"sortOrder":0,"status":1,"createTime":"2026-05-15T18:52:29.9441063"},"timestamp":1778842349947}
+2026-05-15 18:52:29 [DEBUG] common.http_client: Request: GET http://localhost:8088/api/categories/167 | params=None | json=None
+2026-05-15 18:52:29 [DEBUG] common.http_client: Response: 200  | elapsed=10ms | body={"code":200,"message":"success","data":{"id":167,"name":"分类_cupj","description":"Description for 分类_cupj","parentId":0,"sortOrder":0,"status":1,"createTime":"2026-05-15T18:52:30"},"timestamp":1778842349957}
+2026-05-15 18:52:29 [DEBUG] common.http_client: Request: DELETE http://localhost:8088/api/categories/167 | params=None | json=None
+2026-05-15 18:52:29 [DEBUG] common.http_client: Response: 200  | elapsed=13ms | body={"code":200,"message":"删除成功","timestamp":1778842349972}

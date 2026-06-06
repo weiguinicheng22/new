@@ -1,0 +1,2 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_投资显示精华不会.', 'content': '<p>专业影响你们说明不要有限.是否发生这是时间.免费这个有些.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+DEBUG    common.http_client:http_client.py:47 Response: 403  | elapsed=2ms | body=

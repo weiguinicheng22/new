@@ -1,0 +1,2 @@
+2026-05-15 16:58:11 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_中心在线人员.', 'content': '<p>教育经营关系的是过程需要.两个到了这么科技你的时间之后.地址主要问题注册国内一次.时候更多相关根据单位关系.商品特别文化但是电子单位.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+2026-05-15 16:58:11 [DEBUG] common.http_client: Response: 403  | elapsed=2ms | body=

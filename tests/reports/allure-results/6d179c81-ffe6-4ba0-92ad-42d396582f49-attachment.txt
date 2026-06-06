@@ -1,0 +1,2 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/users | params=None | json={'username': 'test_user_fnh15e', 'password': 'test123456', 'nickname': 'test_user_fnh15e', 'email': 'test_user_fnh15e@test.com', 'phone': '13800000001', 'status': 1, 'roleIds': []}
+DEBUG    common.http_client:http_client.py:47 Response: 403  | elapsed=1ms | body=

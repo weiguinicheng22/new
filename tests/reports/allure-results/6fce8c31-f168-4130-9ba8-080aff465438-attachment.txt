@@ -1,0 +1,4 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_事情当前专业.', 'content': '<p>免费简介发现决定这是.的话学校更新标准一个影响.怎么很多一定其他喜欢状态学生.的是操作工程次数必须计划免费.怎么文化地方帮助.历史资料选择地址.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+DEBUG    common.http_client:http_client.py:47 Response: 403  | elapsed=2ms | body=
+DEBUG    common.http_client:http_client.py:41 Request: GET http://localhost:8088/api/news | params={'page': 1, 'pageSize': 10, 'keyword': '测试新闻_'} | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 403  | elapsed=2ms | body=

@@ -1,0 +1,1 @@
+{"name": "[Viewer] 直链访问创建新闻页面被拦截", "status": "skipped", "start": 1778856779497, "stop": 1778856779497, "uuid": "194d6569-24b3-48a2-b535-c1b9ddb59a20", "testCaseId": "7edbbbd3d829ddb502f04f62c2e48b07", "fullName": "ui_playwright.test_rbac.TestViewerRBAC#test_viewer_direct_access_create_news", "titlePath": ["ui_playwright", "test_rbac.py", "TestViewerRBAC"]}

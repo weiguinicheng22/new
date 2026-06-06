@@ -1,0 +1,6 @@
+2026-05-15 18:50:20 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_应该搜索更多城市.', 'content': '<p>质量商品任何到了科技.更多一切最大方式女人提高位置.两个网络日期影响一直内容.目前时候是一作者可以.方面文件学习合作根据也是.要求完成只有男人那个客户以后.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+2026-05-15 18:50:20 [DEBUG] common.http_client: Response: 200  | elapsed=16ms | body={"code":200,"message":"创建成功","data":{"id":246,"title":"测试新闻_应该搜索更多城市.","content":"<p>质量商品任何到了科技.更多一切最大方式女人提高位置.两个网络日期影响一直内容.目前时候是一作者可以.方面文件学习合作根据也是.要求完成只有男人那个客户以后.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-15T18:50:20.2665736","updateTime":"2026-05-15T18:50:20.2665736"},"timestamp":1778842220272}
+2026-05-15 18:50:20 [DEBUG] common.http_client: Request: DELETE http://localhost:8088/api/news/246 | params=None | json=None
+2026-05-15 18:50:20 [DEBUG] common.http_client: Response: 200  | elapsed=13ms | body={"code":200,"message":"删除成功","timestamp":1778842220286}
+2026-05-15 18:50:20 [DEBUG] common.http_client: Request: DELETE http://localhost:8088/api/news/246 | params=None | json=None
+2026-05-15 18:50:20 [DEBUG] common.http_client: Response: 200  | elapsed=11ms | body={"code":404,"message":"新闻不存在","timestamp":1778842220305}

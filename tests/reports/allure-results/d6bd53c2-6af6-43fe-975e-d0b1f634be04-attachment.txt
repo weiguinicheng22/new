@@ -1,0 +1,6 @@
+2026-05-15 18:52:01 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/categories | params=None | json={'name': '分类_o2uo', 'description': 'Description for 分类_o2uo', 'parentId': 0, 'sortOrder': 5, 'status': 1}
+2026-05-15 18:52:01 [DEBUG] common.http_client: Response: 200  | elapsed=14ms | body={"code":200,"message":"创建成功","data":{"id":160,"name":"分类_o2uo","description":"Description for 分类_o2uo","parentId":0,"sortOrder":5,"status":1,"createTime":"2026-05-15T18:52:01.7950577"},"timestamp":1778842321798}
+2026-05-15 18:52:01 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/categories/160 | params=None | json={'sortOrder': 99}
+2026-05-15 18:52:01 [DEBUG] common.http_client: Response: 200  | elapsed=15ms | body={"code":200,"message":"更新成功","data":{"id":160,"name":"分类_o2uo","description":"Description for 分类_o2uo","parentId":0,"sortOrder":99,"status":1,"createTime":"2026-05-15T18:52:02"},"timestamp":1778842321814}
+2026-05-15 18:52:01 [DEBUG] common.http_client: Request: DELETE http://localhost:8088/api/categories/160 | params=None | json=None
+2026-05-15 18:52:01 [DEBUG] common.http_client: Response: 200  | elapsed=14ms | body={"code":200,"message":"删除成功","timestamp":1778842321831}

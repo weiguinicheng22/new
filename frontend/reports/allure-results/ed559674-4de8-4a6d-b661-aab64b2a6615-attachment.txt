@@ -1,0 +1,6 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/roles | params=None | json={'roleName': '测试角色_9yg5', 'roleCode': 'test_role_uxxs', 'description': '', 'status': 0}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=13ms | body={"code":200,"message":"创建成功","data":{"id":20,"roleName":"测试角色_9yg5","roleCode":"test_role_uxxs","description":"","status":0,"createTime":"2026-05-16T22:27:46.2810014"},"timestamp":1778941666283}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/roles/20 | params=None | json={'status': 1}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=14ms | body={"code":200,"message":"更新成功","data":{"id":20,"roleName":"测试角色_9yg5","roleCode":"test_role_uxxs","description":"","status":1,"createTime":"2026-05-16T22:27:46"},"timestamp":1778941666298}
+DEBUG    common.http_client:http_client.py:41 Request: DELETE http://localhost:8088/api/roles/20 | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=13ms | body={"code":200,"message":"删除成功","timestamp":1778941666314}

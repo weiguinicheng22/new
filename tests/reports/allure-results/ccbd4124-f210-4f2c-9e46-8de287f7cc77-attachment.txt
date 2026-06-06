@@ -1,0 +1,2 @@
+2026-05-15 16:58:12 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/users | params=None | json={'username': 'test_user_enwwl9', 'password': 'test123456', 'nickname': 'test_user_enwwl9', 'email': 'test_user_enwwl9@test.com', 'phone': '13800000001', 'status': 1, 'roleIds': []}
+2026-05-15 16:58:12 [DEBUG] common.http_client: Response: 403  | elapsed=2ms | body=

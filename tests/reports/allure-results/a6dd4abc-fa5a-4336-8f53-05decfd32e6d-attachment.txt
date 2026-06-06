@@ -1,0 +1,4 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/categories | params=None | json={'name': '分类_vhsi', 'description': 'Description for 分类_vhsi', 'parentId': 0, 'sortOrder': 0, 'status': 1}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=14ms | body={"code":200,"message":"创建成功","data":{"id":38,"name":"分类_vhsi","description":"Description for 分类_vhsi","parentId":0,"sortOrder":0,"status":1,"createTime":"2026-05-15T17:00:33.8955804"},"timestamp":1778835633899}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/categories/38 | params=None | json={'status': 0}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=17ms | body={"code":200,"message":"更新成功","data":{"id":38,"name":"分类_vhsi","description":"Description for 分类_vhsi","parentId":0,"sortOrder":0,"status":0,"createTime":"2026-05-15T17:00:34"},"timestamp":1778835633917}

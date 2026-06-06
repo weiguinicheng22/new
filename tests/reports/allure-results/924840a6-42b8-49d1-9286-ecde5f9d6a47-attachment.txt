@@ -1,0 +1,2 @@
+2026-05-15 16:54:34 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/auth/refresh | params=None | json={'refreshToken': 'fake_refresh_token_12345'}
+2026-05-15 16:54:34 [DEBUG] common.http_client: Response: 403  | elapsed=3ms | body=

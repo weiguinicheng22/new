@@ -1,0 +1,6 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_国家社区.', 'content': '<p>经验如何来源.人员控制中国只有学生如此所以.帖子文化软件支持都是类别如此.如何空间不会其他.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=18ms | body={"code":200,"message":"创建成功","data":{"id":72,"title":"测试新闻_国家社区.","content":"<p>经验如何来源.人员控制中国只有学生如此所以.帖子文化软件支持都是类别如此.如何空间不会其他.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-16T22:24:36.158986","updateTime":"2026-05-16T22:24:36.158986"},"timestamp":1778941476165}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/news/72/approve | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=12ms | body={"code":400,"message":"只有待审核的新闻才能通过","timestamp":1778941476182}
+DEBUG    common.http_client:http_client.py:41 Request: DELETE http://localhost:8088/api/news/72 | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=16ms | body={"code":200,"message":"删除成功","timestamp":1778941476201}

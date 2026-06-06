@@ -1,0 +1,6 @@
+2026-05-15 18:49:07 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/users | params=None | json={'username': 'test_user_lvlx9e', 'password': 'test123456', 'nickname': 'test_user_lvlx9e', 'email': 'test_user_lvlx9e@test.com', 'phone': '13800000001', 'status': 1, 'roleIds': []}
+2026-05-15 18:49:07 [DEBUG] common.http_client: Response: 200  | elapsed=131ms | body={"code":200,"message":"创建成功","data":{"id":68,"username":"test_user_lvlx9e","nickname":"test_user_lvlx9e","email":"test_user_lvlx9e@test.com","phone":"13800000001","status":1,"roles":["viewer"],"roleIds":[3],"createTime":"2026-05-15T18:49:07.2006513","updateTime":"2026-05-15T18:49:07.2006513"},"timestamp":1778842147207}
+2026-05-15 18:49:07 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/users/68/password | params=None | json={'oldPassword': 'test123456', 'newPassword': 'newPass123'}
+2026-05-15 18:49:07 [DEBUG] common.http_client: Response: 500  | elapsed=10ms | body={"code":500,"message":"服务器内部错误","timestamp":1778842147223}
+2026-05-15 18:49:07 [DEBUG] common.http_client: Request: DELETE http://localhost:8088/api/users/68 | params=None | json=None
+2026-05-15 18:49:07 [DEBUG] common.http_client: Response: 200  | elapsed=17ms | body={"code":200,"message":"删除成功","timestamp":1778842147239}

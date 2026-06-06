@@ -1,0 +1,2 @@
+2026-05-15 16:58:09 [DEBUG] common.http_client: Request: GET http://localhost:8088/api/auth/captcha | params=None | json=None
+2026-05-15 16:58:09 [DEBUG] common.http_client: Response: 200  | elapsed=13ms | body={"code":200,"message":"success","data":{"key":"d27f12dd","code":"35058"},"timestamp":1778835489293}

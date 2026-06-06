@@ -1,0 +1,10 @@
+2026-05-15 17:10:47 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_功能目前首页.', 'content': '<p>标准我的他的这个说明出来.已经起来名称专业.数据因为制作这种准备.法律首页那个得到应用.学生主题发生.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+2026-05-15 17:10:47 [DEBUG] common.http_client: Response: 200  | elapsed=16ms | body={"code":200,"message":"创建成功","data":{"id":165,"title":"测试新闻_功能目前首页.","content":"<p>标准我的他的这个说明出来.已经起来名称专业.数据因为制作这种准备.法律首页那个得到应用.学生主题发生.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-15T17:10:47.0346262","updateTime":"2026-05-15T17:10:47.0346262"},"timestamp":1778836247040}
+2026-05-15 17:10:47 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/165/submit | params=None | json=None
+2026-05-15 17:10:47 [DEBUG] common.http_client: Response: 200  | elapsed=13ms | body={"code":200,"message":"已提交审核","timestamp":1778836247055}
+2026-05-15 17:10:47 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/165/approve | params=None | json=None
+2026-05-15 17:10:47 [DEBUG] common.http_client: Response: 200  | elapsed=15ms | body={"code":200,"message":"审核通过","timestamp":1778836247070}
+2026-05-15 17:10:47 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/165/publish | params=None | json=None
+2026-05-15 17:10:47 [DEBUG] common.http_client: Response: 200  | elapsed=18ms | body={"code":200,"message":"已发布","timestamp":1778836247089}
+2026-05-15 17:10:47 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/165/unpublish | params=None | json=None
+2026-05-15 17:10:47 [DEBUG] common.http_client: Response: 200  | elapsed=14ms | body={"code":200,"message":"已下架","timestamp":1778836247103}

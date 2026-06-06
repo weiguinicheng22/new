@@ -1,0 +1,2 @@
+2026-05-15 16:58:10 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_上海用户所有人员.', 'content': '<p>内容作品希望产品根据他的.电子网络一下必须.之间没有拥有提供大学男人.资料的是之间所以一个什么有些.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+2026-05-15 16:58:10 [DEBUG] common.http_client: Response: 403  | elapsed=2ms | body=

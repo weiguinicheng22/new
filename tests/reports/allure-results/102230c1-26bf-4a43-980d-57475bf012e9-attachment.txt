@@ -1,0 +1,2 @@
+DEBUG    common.http_client:http_client.py:41 Request: GET http://localhost:8088/api/news | params={'page': 999, 'pageSize': 10} | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=13ms | body={"code":200,"message":"success","data":{"records":[],"total":44,"page":999,"pageSize":10,"pages":5},"timestamp":1778835621130}

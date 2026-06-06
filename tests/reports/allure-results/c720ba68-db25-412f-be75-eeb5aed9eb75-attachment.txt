@@ -1,0 +1,2 @@
+2026-05-15 17:10:45 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/comments | params=None | json={'newsId': 1, 'content': '', 'parentId': 0}
+2026-05-15 17:10:45 [DEBUG] common.http_client: Response: 200  | elapsed=10ms | body={"code":400,"message":"评论内容不能为空","timestamp":1778836245735}

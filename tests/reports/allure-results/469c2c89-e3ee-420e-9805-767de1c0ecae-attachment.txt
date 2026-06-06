@@ -1,0 +1,8 @@
+2026-05-15 18:33:04 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_部门最新.', 'content': '<p>发表今年应该北京.非常作者上海公司有些之间市场.因此控制一样.政府组织一切网上美国下载登录.以下手机那么电影.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+2026-05-15 18:33:04 [DEBUG] common.http_client: Response: 200  | elapsed=16ms | body={"code":200,"message":"创建成功","data":{"id":195,"title":"测试新闻_部门最新.","content":"<p>发表今年应该北京.非常作者上海公司有些之间市场.因此控制一样.政府组织一切网上美国下载登录.以下手机那么电影.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-15T18:33:04.4709359","updateTime":"2026-05-15T18:33:04.4709359"},"timestamp":1778841184476}
+2026-05-15 18:33:04 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/195/submit | params=None | json=None
+2026-05-15 18:33:04 [DEBUG] common.http_client: Response: 200  | elapsed=15ms | body={"code":200,"message":"已提交审核","timestamp":1778841184492}
+2026-05-15 18:33:04 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/195/approve | params=None | json=None
+2026-05-15 18:33:04 [DEBUG] common.http_client: Response: 200  | elapsed=17ms | body={"code":200,"message":"审核通过","timestamp":1778841184508}
+2026-05-15 18:33:04 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/195/publish | params=None | json=None
+2026-05-15 18:33:04 [DEBUG] common.http_client: Response: 200  | elapsed=15ms | body={"code":200,"message":"已发布","timestamp":1778841184526}

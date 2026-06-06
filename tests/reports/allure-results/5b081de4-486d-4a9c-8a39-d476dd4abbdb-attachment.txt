@@ -1,0 +1,2 @@
+2026-05-15 16:58:12 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/users/1 | params=None | json={'nickname': 'UpdatedAdmin'}
+2026-05-15 16:58:12 [DEBUG] common.http_client: Response: 403  | elapsed=2ms | body=

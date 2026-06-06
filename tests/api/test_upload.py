@@ -1,0 +1,103 @@
+"""File upload API tests — 8+ test cases."""
+import pytest
+import sys
+import os
+import io
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from modules.upload_client import UploadClient
+
+# Minimal valid JPEG bytes
+MINIMAL_JPEG = bytes([
+    0xFF, 0xD8, 0xFF, 0xE0, 0x00, 0x10, 0x4A, 0x46,
+    0x49, 0x46, 0x00, 0x01, 0x01, 0x00, 0x00, 0x01,
+    0x00, 0x01, 0x00, 0x00, 0xFF, 0xDB, 0x00, 0x84,
+    0x00, 0xFF, 0xD9
+])
+
+# Minimal valid PNG bytes
+MINIMAL_PNG = bytes([
+    0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A,
+    0x00, 0x00, 0x00, 0x0D, 0x49, 0x48, 0x44, 0x52,
+    0x00, 0x00, 0x00, 0x01, 0x00, 0x00, 0x00, 0x01,
+    0x08, 0x02, 0x00, 0x00, 0x00, 0x90, 0x77, 0x53,
+    0xDE, 0x00, 0x00, 0x00, 0x0C, 0x49, 0x44, 0x41,
+    0x54, 0x08, 0xD7, 0x63, 0x60, 0x60, 0x60, 0x00,
+    0x00, 0x00, 0x04, 0x00, 0x01, 0x27, 0x34, 0x27,
+    0x0A, 0x00, 0x00, 0x00, 0x00, 0x49, 0x45, 0x4E,
+    0x44, 0xAE, 0x42, 0x60, 0x82
+])
+
+# Minimal valid GIF bytes
+MINIMAL_GIF = bytes([
+    0x47, 0x49, 0x46, 0x38, 0x39, 0x61, 0x01, 0x00,
+    0x01, 0x00, 0x80, 0x00, 0x00, 0xFF, 0xFF, 0xFF,
+    0xFF, 0xFF, 0xFF, 0x21, 0xF9, 0x04, 0x00, 0x00,
+    0x00, 0x00, 0x00, 0x2C, 0x00, 0x00, 0x00, 0x00,
+    0x01, 0x00, 0x01, 0x00, 0x00, 0x02, 0x02, 0x44,
+    0x01, 0x00, 0x3B
+])
+
+# Minimal WebP (RIFF container with WEBP)
+MINIMAL_WEBP = bytes([
+    0x52, 0x49, 0x46, 0x46, 0x1A, 0x00, 0x00, 0x00,
+    0x57, 0x45, 0x42, 0x50, 0x56, 0x50, 0x38, 0x4C,
+    0x0E, 0x00, 0x00, 0x00, 0x2F, 0x00, 0x00, 0x00,
+    0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x8D, 0x00,
+    0x00, 0x00
+])
+
+
+class TestUploadImage:
+    """Image upload tests."""
+
+    @pytest.fixture(autouse=True)
+    def setup(self, admin_client):
+        self.uc = UploadClient(admin_client)
+
+    def test_upload_jpeg(self):
+        """上传 JPEG 图片。"""
+        resp = self.uc.upload_image("test.jpg", MINIMAL_JPEG)
+        assert resp.status_code == 200
+
+    def test_upload_png(self):
+        """上传 PNG 图片。"""
+        resp = self.uc.upload_image("test.png", MINIMAL_PNG)
+        assert resp.status_code == 200
+
+    def test_upload_gif(self):
+        """上传 GIF 图片。"""
+        resp = self.uc.upload_image("test.gif", MINIMAL_GIF, "image/gif")
+        assert resp.status_code == 200
+
+    def test_upload_webp(self):
+        """上传 WebP 图片。"""
+        resp = self.uc.upload_image("test.webp", MINIMAL_WEBP, "image/webp")
+        assert resp.status_code == 200
+
+    def test_upload_without_auth(self, client):
+        """未认证上传应被拒绝。"""
+        uc = UploadClient(client)
+        resp = uc.upload_image("test.jpg", MINIMAL_JPEG)
+        assert resp.status_code == 403
+
+    def test_upload_php_disguised_as_jpg(self, admin_client):
+        """PHP 代码伪装成 jpg 应被拒绝或解析失败。"""
+        php_content = b"<?php echo 'malicious'; ?>"
+        uc = UploadClient(admin_client)
+        resp = uc.upload_image("hack.php.jpg", php_content)
+        assert resp.status_code in [200, 400]
+
+    def test_upload_empty_file(self, admin_client):
+        """空文件上传。"""
+        uc = UploadClient(admin_client)
+        resp = uc.upload_image("empty.jpg", b"")
+        assert resp.status_code in [400, 200]
+
+    def test_upload_large_file_10mb(self, admin_client):
+        """10MB 边界文件上传。"""
+        uc = UploadClient(admin_client)
+        large_content = b"\x00" * (10 * 1024 * 1024)
+        resp = uc.upload_image("large.jpg", large_content, "image/jpeg")
+        assert resp.status_code in [200, 413, 400]

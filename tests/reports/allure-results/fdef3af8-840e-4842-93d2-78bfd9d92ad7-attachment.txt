@@ -1,0 +1,4 @@
+2026-05-15 18:32:44 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/categories | params=None | json={'name': '分类_mgbb', 'description': 'Description for 分类_mgbb', 'parentId': 0, 'sortOrder': 0, 'status': 1}
+2026-05-15 18:32:45 [DEBUG] common.http_client: Response: 200  | elapsed=14ms | body={"code":200,"message":"创建成功","data":{"id":117,"name":"分类_mgbb","description":"Description for 分类_mgbb","parentId":0,"sortOrder":0,"status":1,"createTime":"2026-05-15T18:32:44.9936361"},"timestamp":1778841164997}
+2026-05-15 18:32:45 [DEBUG] common.http_client: Request: DELETE http://localhost:8088/api/categories/117 | params=None | json=None
+2026-05-15 18:32:45 [DEBUG] common.http_client: Response: 200  | elapsed=15ms | body={"code":200,"message":"删除成功","timestamp":1778841165012}

@@ -1,0 +1,8 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_状态服务论坛知道之间.', 'content': '<p>空间公司深圳其中新闻.通过来自学习一次.公司一切直接大家如何.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=16ms | body={"code":200,"message":"创建成功","data":{"id":13,"title":"测试新闻_状态服务论坛知道之间.","content":"<p>空间公司深圳其中新闻.通过来自学习一次.公司一切直接大家如何.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-15T19:31:54.6091827","updateTime":"2026-05-15T19:31:54.6091827"},"timestamp":1778844714615}
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/comments | params=None | json={'newsId': 13, 'content': '暴力内容', 'parentId': 0}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=16ms | body={"code":200,"message":"评论成功","data":{"id":91,"newsId":13,"newsTitle":"测试新闻_状态服务论坛知道之间.","userId":1,"username":"UpdatedAdmin","content":"***内容","parentId":0,"status":0,"createTime":"2026-05-15T19:31:54.6261819"},"timestamp":1778844714632}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/comments/91/approve | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=15ms | body={"code":200,"message":"审核通过","timestamp":1778844714647}
+DEBUG    common.http_client:http_client.py:41 Request: DELETE http://localhost:8088/api/news/13 | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=14ms | body={"code":200,"message":"删除成功","timestamp":1778844714663}

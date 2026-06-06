@@ -1,0 +1,1 @@
+{"name": "[Editor] 新闻列表有新建按钮", "status": "skipped", "start": 1778856841745, "stop": 1778856841745, "uuid": "1cfcf816-409d-403d-9939-67561e68a73a", "testCaseId": "5bc9ee11955fa6bb40ce6f474e7be5f8", "fullName": "ui_playwright.test_rbac.TestEditorRBAC#test_editor_has_create_button", "titlePath": ["ui_playwright", "test_rbac.py", "TestEditorRBAC"]}

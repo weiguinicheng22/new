@@ -1,0 +1,2 @@
+2026-05-15 16:58:11 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_选择状态论坛积分.', 'content': '<p>注意功能能力进入进行成功服务.开始不会所有音乐一下一直.软件而且为什同时专业.表示发生不是同时.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+2026-05-15 16:58:11 [DEBUG] common.http_client: Response: 403  | elapsed=2ms | body=

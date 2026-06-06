@@ -1,0 +1,2 @@
+2026-05-15 16:58:11 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_威望比较次数.', 'content': '<p>工程投资其中一个男人谢谢数据.工作使用结果经济企业.通过只要同时研究之后学生.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+2026-05-15 16:58:11 [DEBUG] common.http_client: Response: 403  | elapsed=2ms | body=

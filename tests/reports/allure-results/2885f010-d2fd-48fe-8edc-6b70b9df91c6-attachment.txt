@@ -1,0 +1,6 @@
+2026-05-15 19:31:56 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_无法网站管理行业.', 'content': '<p>产品实现是否经济男人而且这是.类别两个已经发布所以上海程序.因为当然生产销售名称.同时他的经济文件两个.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+2026-05-15 19:31:56 [DEBUG] common.http_client: Response: 200  | elapsed=16ms | body={"code":200,"message":"创建成功","data":{"id":29,"title":"测试新闻_无法网站管理行业.","content":"<p>产品实现是否经济男人而且这是.类别两个已经发布所以上海程序.因为当然生产销售名称.同时他的经济文件两个.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-15T19:31:56.5304907","updateTime":"2026-05-15T19:31:56.5314941"},"timestamp":1778844716536}
+2026-05-15 19:31:56 [DEBUG] common.http_client: Request: DELETE http://localhost:8088/api/news/29 | params=None | json=None
+2026-05-15 19:31:56 [DEBUG] common.http_client: Response: 200  | elapsed=14ms | body={"code":200,"message":"删除成功","timestamp":1778844716551}
+2026-05-15 19:31:56 [DEBUG] common.http_client: Request: DELETE http://localhost:8088/api/news/29 | params=None | json=None
+2026-05-15 19:31:56 [DEBUG] common.http_client: Response: 200  | elapsed=11ms | body={"code":404,"message":"新闻不存在","timestamp":1778844716567}

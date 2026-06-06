@@ -1,0 +1,2 @@
+2026-05-15 16:58:08 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/auth/login | params=None | json={'username': '', 'password': 'admin123'}
+2026-05-15 16:58:08 [DEBUG] common.http_client: Response: 400  | elapsed=4ms | body={"code":400,"message":"username: 用户名不能为空","timestamp":1778835488083}

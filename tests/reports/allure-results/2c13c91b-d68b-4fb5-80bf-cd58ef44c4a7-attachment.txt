@@ -1,0 +1,4 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/categories | params=None | json={'name': '分类_4lyc', 'description': 'Description for 分类_4lyc', 'parentId': 0, 'sortOrder': 0, 'status': 1}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=14ms | body={"code":200,"message":"创建成功","data":{"id":18,"name":"分类_4lyc","description":"Description for 分类_4lyc","parentId":0,"sortOrder":0,"status":1,"createTime":"2026-05-15T16:59:48.6539068"},"timestamp":1778835588657}
+DEBUG    common.http_client:http_client.py:41 Request: DELETE http://localhost:8088/api/categories/18 | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=17ms | body={"code":200,"message":"删除成功","timestamp":1778835588675}

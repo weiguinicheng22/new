@@ -1,0 +1,4 @@
+2026-05-15 19:31:54 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/categories | params=None | json={'name': '分类_ossd', 'description': 'Description for 分类_ossd', 'parentId': 0, 'sortOrder': 0, 'status': 1}
+2026-05-15 19:31:54 [DEBUG] common.http_client: Response: 200  | elapsed=14ms | body={"code":200,"message":"创建成功","data":{"id":17,"name":"分类_ossd","description":"Description for 分类_ossd","parentId":0,"sortOrder":0,"status":1,"createTime":"2026-05-15T19:31:54.3811245"},"timestamp":1778844714385}
+2026-05-15 19:31:54 [DEBUG] common.http_client: Request: DELETE http://localhost:8088/api/categories/17 | params=None | json=None
+2026-05-15 19:31:54 [DEBUG] common.http_client: Response: 200  | elapsed=16ms | body={"code":200,"message":"删除成功","timestamp":1778844714402}

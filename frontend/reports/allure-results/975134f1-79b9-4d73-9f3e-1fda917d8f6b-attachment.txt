@@ -1,0 +1,6 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/categories | params=None | json={'name': '分类_ifmz', 'description': 'Description for 分类_ifmz', 'parentId': 0, 'sortOrder': 0, 'status': 1}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=15ms | body={"code":200,"message":"创建成功","data":{"id":49,"name":"分类_ifmz","description":"Description for 分类_ifmz","parentId":0,"sortOrder":0,"status":1,"createTime":"2026-05-16T22:26:14.7033653"},"timestamp":1778941574708}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/categories/49 | params=None | json={'status': 0}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=20ms | body={"code":200,"message":"更新成功","data":{"id":49,"name":"分类_ifmz","description":"Description for 分类_ifmz","parentId":0,"sortOrder":0,"status":0,"createTime":"2026-05-16T22:26:15"},"timestamp":1778941574724}
+DEBUG    common.http_client:http_client.py:41 Request: DELETE http://localhost:8088/api/categories/49 | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=15ms | body={"code":200,"message":"删除成功","timestamp":1778941574750}

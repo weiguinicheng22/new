@@ -1,0 +1,12 @@
+2026-05-15 18:50:20 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_我的留言最大加入.', 'content': '<p>中心销售状态搜索.进行登录在线过程市场.程序然后我们起来准备同时.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+2026-05-15 18:50:20 [DEBUG] common.http_client: Response: 200  | elapsed=15ms | body={"code":200,"message":"创建成功","data":{"id":244,"title":"测试新闻_我的留言最大加入.","content":"<p>中心销售状态搜索.进行登录在线过程市场.程序然后我们起来准备同时.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-15T18:50:20.1323438","updateTime":"2026-05-15T18:50:20.1323438"},"timestamp":1778842220136}
+2026-05-15 18:50:20 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/244/submit | params=None | json=None
+2026-05-15 18:50:20 [DEBUG] common.http_client: Response: 200  | elapsed=14ms | body={"code":200,"message":"已提交审核","timestamp":1778842220151}
+2026-05-15 18:50:20 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/244/approve | params=None | json=None
+2026-05-15 18:50:20 [DEBUG] common.http_client: Response: 200  | elapsed=13ms | body={"code":200,"message":"审核通过","timestamp":1778842220165}
+2026-05-15 18:50:20 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/244/publish | params=None | json=None
+2026-05-15 18:50:20 [DEBUG] common.http_client: Response: 200  | elapsed=13ms | body={"code":200,"message":"已发布","timestamp":1778842220179}
+2026-05-15 18:50:20 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/244/unpublish | params=None | json=None
+2026-05-15 18:50:20 [DEBUG] common.http_client: Response: 200  | elapsed=13ms | body={"code":200,"message":"已下架","timestamp":1778842220194}
+2026-05-15 18:50:20 [DEBUG] common.http_client: Request: DELETE http://localhost:8088/api/news/244 | params=None | json=None
+2026-05-15 18:50:20 [DEBUG] common.http_client: Response: 200  | elapsed=13ms | body={"code":200,"message":"删除成功","timestamp":1778842220209}

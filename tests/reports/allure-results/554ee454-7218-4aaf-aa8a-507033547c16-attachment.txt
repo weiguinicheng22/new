@@ -1,0 +1,4 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/auth/logout | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=10ms | body={"code":200,"message":"已登出","timestamp":1778836209319}
+DEBUG    common.http_client:http_client.py:41 Request: GET http://localhost:8088/api/auth/me | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 403  | elapsed=1ms | body=

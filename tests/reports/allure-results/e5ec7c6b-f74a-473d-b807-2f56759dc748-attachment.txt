@@ -1,0 +1,2 @@
+2026-05-15 17:06:55 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/users | params=None | json={'username': 'test_user_jk338a', 'password': '123', 'nickname': 'test_user_jk338a', 'email': 'test_user_jk338a@test.com', 'phone': '13800000001', 'status': 1, 'roleIds': []}
+2026-05-15 17:06:55 [DEBUG] common.http_client: Response: 400  | elapsed=7ms | body={"code":400,"message":"password: 密码长度6-50字符","timestamp":1778836015104}

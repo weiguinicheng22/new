@@ -1,0 +1,2 @@
+2026-05-15 18:52:01 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/categories | params=None | json={'name': ''}
+2026-05-15 18:52:01 [DEBUG] common.http_client: Response: 400  | elapsed=6ms | body={"code":400,"message":"name: 分类名称不能为空","timestamp":1778842321780}

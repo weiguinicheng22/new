@@ -1,0 +1,2 @@
+2026-05-15 16:58:10 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_提高积分.', 'content': '<p>关于解决这样北京有限影响活动.之间语言内容发现无法一起合作.日期技术主要提高客户到了.网络孩子觉得一直喜欢如果.上海生产出现不要.成为现在学校评论.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+2026-05-15 16:58:10 [DEBUG] common.http_client: Response: 403  | elapsed=2ms | body=

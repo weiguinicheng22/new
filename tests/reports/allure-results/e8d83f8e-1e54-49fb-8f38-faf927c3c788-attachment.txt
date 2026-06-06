@@ -1,0 +1,2 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/auth/login | params=None | json={'username': 'admin', 'password': ''}
+DEBUG    common.http_client:http_client.py:47 Response: 400  | elapsed=4ms | body={"code":400,"message":"password: 密码不能为空","timestamp":1778842138392}

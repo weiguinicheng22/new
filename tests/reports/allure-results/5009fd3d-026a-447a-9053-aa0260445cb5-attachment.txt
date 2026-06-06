@@ -1,0 +1,4 @@
+2026-05-15 17:10:42 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/categories | params=None | json={'name': '分类_sudo', 'description': 'Description for 分类_sudo', 'parentId': 0, 'sortOrder': 0, 'status': 1}
+2026-05-15 17:10:42 [DEBUG] common.http_client: Response: 200  | elapsed=13ms | body={"code":200,"message":"创建成功","data":{"id":83,"name":"分类_sudo","description":"Description for 分类_sudo","parentId":0,"sortOrder":0,"status":1,"createTime":"2026-05-15T17:10:42.1810166"},"timestamp":1778836242184}
+2026-05-15 17:10:42 [DEBUG] common.http_client: Request: GET http://localhost:8088/api/categories/83 | params=None | json=None
+2026-05-15 17:10:42 [DEBUG] common.http_client: Response: 200  | elapsed=10ms | body={"code":200,"message":"success","data":{"id":83,"name":"分类_sudo","description":"Description for 分类_sudo","parentId":0,"sortOrder":0,"status":1,"createTime":"2026-05-15T17:10:42"},"timestamp":1778836242195}

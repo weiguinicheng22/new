@@ -1,0 +1,2 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/roles | params=None | json={'roleName': 'test', 'roleCode': ''}
+DEBUG    common.http_client:http_client.py:47 Response: 400  | elapsed=9ms | body={"code":400,"message":"roleCode: 角色编码不能为空","timestamp":1778941591166}

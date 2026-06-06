@@ -1,0 +1,10 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_这是类型觉得点击全国.', 'content': '<p>一直不同可是自己实现两个.但是相关世界希望注册说明完成计划.类别政府语言经营如果制作.工具学校主要管理那个欢迎.全部相关起来会员.工作拥有地方设计技术销售处理.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=16ms | body={"code":200,"message":"创建成功","data":{"id":114,"title":"测试新闻_这是类型觉得点击全国.","content":"<p>一直不同可是自己实现两个.但是相关世界希望注册说明完成计划.类别政府语言经营如果制作.工具学校主要管理那个欢迎.全部相关起来会员.工作拥有地方设计技术销售处理.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-15T17:06:53.8646139","updateTime":"2026-05-15T17:06:53.8646139"},"timestamp":1778836013869}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/news/114/submit | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=14ms | body={"code":200,"message":"已提交审核","timestamp":1778836013886}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/news/114/approve | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=13ms | body={"code":200,"message":"审核通过","timestamp":1778836013900}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/news/114/publish | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=14ms | body={"code":200,"message":"已发布","timestamp":1778836013915}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/news/114/unpublish | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=14ms | body={"code":200,"message":"已下架","timestamp":1778836013929}

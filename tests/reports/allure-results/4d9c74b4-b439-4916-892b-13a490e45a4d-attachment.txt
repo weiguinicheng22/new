@@ -1,0 +1,8 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/categories | params=None | json={'name': '分类_dziy', 'description': 'Description for 分类_dziy', 'parentId': 0, 'sortOrder': 0, 'status': 1}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=12ms | body={"code":200,"message":"创建成功","data":{"id":150,"name":"分类_dziy","description":"Description for 分类_dziy","parentId":0,"sortOrder":0,"status":1,"createTime":"2026-05-15T18:50:15.0373506"},"timestamp":1778842215039}
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/categories | params=None | json={'name': '分类_dziy', 'description': 'Description for 分类_dziy', 'parentId': 0, 'sortOrder': 0, 'status': 1}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=15ms | body={"code":200,"message":"创建成功","data":{"id":151,"name":"分类_dziy","description":"Description for 分类_dziy","parentId":0,"sortOrder":0,"status":1,"createTime":"2026-05-15T18:50:15.0515147"},"timestamp":1778842215055}
+DEBUG    common.http_client:http_client.py:41 Request: DELETE http://localhost:8088/api/categories/150 | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=14ms | body={"code":200,"message":"删除成功","timestamp":1778842215073}
+DEBUG    common.http_client:http_client.py:41 Request: DELETE http://localhost:8088/api/categories/151 | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=14ms | body={"code":200,"message":"删除成功","timestamp":1778842215087}

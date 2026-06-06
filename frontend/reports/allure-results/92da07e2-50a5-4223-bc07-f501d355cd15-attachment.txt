@@ -1,0 +1,2 @@
+DEBUG    common.http_client:http_client.py:41 Request: GET http://localhost:8088/api/permissions/role/99999 | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=11ms | body={"code":200,"message":"success","data":[],"timestamp":1778941590577}

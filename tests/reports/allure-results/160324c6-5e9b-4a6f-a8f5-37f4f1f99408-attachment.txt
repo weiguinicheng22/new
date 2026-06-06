@@ -1,0 +1,6 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_广告会员可以.', 'content': '<p>不会之间提高.工作如此文章说明国家合作.继续认为一次不同语言提高操作.电脑之后过程介绍一些.业务各种次数.价格点击目前状态用户数据.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=17ms | body={"code":200,"message":"创建成功","data":{"id":219,"title":"测试新闻_广告会员可以.","content":"<p>不会之间提高.工作如此文章说明国家合作.继续认为一次不同语言提高操作.电脑之后过程介绍一些.业务各种次数.价格点击目前状态用户数据.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-15T18:49:05.3581132","updateTime":"2026-05-15T18:49:05.3581132"},"timestamp":1778842145364}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/news/219/publish | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=12ms | body={"code":400,"message":"只有已通过的新闻才能发布","timestamp":1778842145381}
+DEBUG    common.http_client:http_client.py:41 Request: DELETE http://localhost:8088/api/news/219 | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=15ms | body={"code":200,"message":"删除成功","timestamp":1778842145395}

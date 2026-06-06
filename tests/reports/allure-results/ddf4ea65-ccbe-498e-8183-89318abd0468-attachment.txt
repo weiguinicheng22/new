@@ -1,0 +1,2 @@
+DEBUG    common.http_client:http_client.py:41 Request: GET http://localhost:8088/api/news/999999 | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=11ms | body={"code":404,"message":"新闻不存在","timestamp":1778842219750}

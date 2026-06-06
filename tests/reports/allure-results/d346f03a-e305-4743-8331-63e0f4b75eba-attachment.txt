@@ -1,0 +1,4 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/users | params=None | json={'username': 'test_user_6bmxkr', 'password': 'test123456', 'nickname': 'test_user_6bmxkr', 'email': 'test_user_6bmxkr@test.com', 'phone': '13800000001', 'status': 1, 'roleIds': []}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=132ms | body={"code":200,"message":"创建成功","data":{"id":60,"username":"test_user_6bmxkr","nickname":"test_user_6bmxkr","email":"test_user_6bmxkr@test.com","phone":"13800000001","status":1,"roles":["viewer"],"roleIds":[3],"createTime":"2026-05-15T18:33:05.7635016","updateTime":"2026-05-15T18:33:05.7635016"},"timestamp":1778841185771}
+DEBUG    common.http_client:http_client.py:41 Request: DELETE http://localhost:8088/api/users/60 | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=14ms | body={"code":200,"message":"删除成功","timestamp":1778841185787}

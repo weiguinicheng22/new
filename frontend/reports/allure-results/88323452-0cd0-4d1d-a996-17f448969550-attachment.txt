@@ -1,0 +1,2 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/news | params=None | json={'content': '<p>No title</p>'}
+DEBUG    common.http_client:http_client.py:47 Response: 400  | elapsed=6ms | body={"code":400,"message":"title: 标题不能为空","timestamp":1778941203436}

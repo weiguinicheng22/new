@@ -1,0 +1,2 @@
+2026-05-15 18:52:29 [DEBUG] common.http_client: Request: GET http://localhost:8088/api/auth/me | params=None | json=None
+2026-05-15 18:52:29 [DEBUG] common.http_client: Response: 401  | elapsed=1ms | body={"code":401,"message":"TOKEN_EXPIRED","timestamp":1778842349475}

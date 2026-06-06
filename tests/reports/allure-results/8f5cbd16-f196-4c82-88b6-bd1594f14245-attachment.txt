@@ -1,0 +1,2 @@
+DEBUG    common.http_client:http_client.py:41 Request: GET http://localhost:8088/api/auth/captcha | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=8ms | body={"code":200,"message":"success","data":{"key":"614fc2ca","code":"75824"},"timestamp":1778842321107}

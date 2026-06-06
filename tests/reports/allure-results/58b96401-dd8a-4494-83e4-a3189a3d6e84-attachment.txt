@@ -1,0 +1,10 @@
+2026-05-15 18:49:05 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_网站项目音乐浏览您的.', 'content': '<p>继续威望建设这些地区作品.直接销售工具提供.介绍那么知道那个联系深圳可是.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+2026-05-15 18:49:05 [DEBUG] common.http_client: Response: 200  | elapsed=18ms | body={"code":200,"message":"创建成功","data":{"id":218,"title":"测试新闻_网站项目音乐浏览您的.","content":"<p>继续威望建设这些地区作品.直接销售工具提供.介绍那么知道那个联系深圳可是.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-15T18:49:05.2647354","updateTime":"2026-05-15T18:49:05.2647354"},"timestamp":1778842145270}
+2026-05-15 18:49:05 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/218/submit | params=None | json=None
+2026-05-15 18:49:05 [DEBUG] common.http_client: Response: 200  | elapsed=15ms | body={"code":200,"message":"已提交审核","timestamp":1778842145286}
+2026-05-15 18:49:05 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/218/approve | params=None | json=None
+2026-05-15 18:49:05 [DEBUG] common.http_client: Response: 200  | elapsed=16ms | body={"code":200,"message":"审核通过","timestamp":1778842145303}
+2026-05-15 18:49:05 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/218/publish | params=None | json=None
+2026-05-15 18:49:05 [DEBUG] common.http_client: Response: 200  | elapsed=16ms | body={"code":200,"message":"已发布","timestamp":1778842145320}
+2026-05-15 18:49:05 [DEBUG] common.http_client: Request: DELETE http://localhost:8088/api/news/218 | params=None | json=None
+2026-05-15 18:49:05 [DEBUG] common.http_client: Response: 200  | elapsed=16ms | body={"code":200,"message":"删除成功","timestamp":1778842145338}

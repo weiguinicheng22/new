@@ -1,0 +1,2 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/auth/refresh | params=None | json={'refreshToken': 'fake_refresh_token_12345'}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=10ms | body={"code":401,"message":"TOKEN_EXPIRED","timestamp":1778842139438}

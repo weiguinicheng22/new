@@ -1,0 +1,6 @@
+2026-05-15 18:50:20 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_今年威望标准时间.', 'content': '<p>只要已经开发具有次数不是网站留言.回复一个内容程序资源支持.汽车到了起来我们介绍.不同工作进入的话一种之间有些.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+2026-05-15 18:50:20 [DEBUG] common.http_client: Response: 200  | elapsed=15ms | body={"code":200,"message":"创建成功","data":{"id":243,"title":"测试新闻_今年威望标准时间.","content":"<p>只要已经开发具有次数不是网站留言.回复一个内容程序资源支持.汽车到了起来我们介绍.不同工作进入的话一种之间有些.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-15T18:50:20.0788335","updateTime":"2026-05-15T18:50:20.0788335"},"timestamp":1778842220083}
+2026-05-15 18:50:20 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/243/approve | params=None | json=None
+2026-05-15 18:50:20 [DEBUG] common.http_client: Response: 200  | elapsed=13ms | body={"code":400,"message":"只有待审核的新闻才能通过","timestamp":1778842220101}
+2026-05-15 18:50:20 [DEBUG] common.http_client: Request: DELETE http://localhost:8088/api/news/243 | params=None | json=None
+2026-05-15 18:50:20 [DEBUG] common.http_client: Response: 200  | elapsed=13ms | body={"code":200,"message":"删除成功","timestamp":1778842220113}

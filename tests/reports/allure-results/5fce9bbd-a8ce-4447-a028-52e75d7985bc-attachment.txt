@@ -1,0 +1,2 @@
+2026-05-15 19:31:57 [DEBUG] common.http_client: Request: GET http://localhost:8088/api/users/1 | params=None | json=None
+2026-05-15 19:31:57 [DEBUG] common.http_client: Response: 200  | elapsed=11ms | body={"code":200,"message":"success","data":{"id":1,"username":"admin","nickname":"UpdatedAdmin","email":"admin@news.com","avatar":"/upload/2026/05/14/7bb212ce.png","status":1,"roles":["super_admin"],"roleIds":[1],"createTime":"2026-05-13T10:25:03","updateTime":"2026-05-13T10:25:03"},"timestamp":1778844717262}

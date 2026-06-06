@@ -1,0 +1,9 @@
+2026-05-30T16:51:56.720+08:00  INFO 13416 --- [main] com.example.news.NewsApplication         : Starting NewsApplication v1.0.0-SNAPSHOT using Java 21.0.11 with PID 13416 (D:\news-system-v2\backend\target\news-system-1.0.0-SNAPSHOT.jar started by 18324 in D:\news-system-v2)
+2026-05-30T16:51:56.721+08:00 DEBUG 13416 --- [main] com.example.news.NewsApplication         : Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-30T16:51:56.721+08:00  INFO 13416 --- [main] com.example.news.NewsApplication         : The following 1 profile is active: "dev"
+2026-05-30T16:52:00.411+08:00  INFO 13416 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8088 (http)
+2026-05-30T16:52:00.465+08:00  INFO 13416 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-30T16:52:00.465+08:00  INFO 13416 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-05-30T16:52:00.604+08:00  INFO 13416 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-30T16:52:00.604+08:00  INFO 13416 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3794 ms
+2026-05-30T16:52:02.866+08:00 DEBUG 13416 --- [main] c.e.n.security.JwtAuthenticationFilter   : Filter 'jwtAuthenticationFilter' configured for use

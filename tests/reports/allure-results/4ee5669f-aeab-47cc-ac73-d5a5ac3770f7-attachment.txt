@@ -1,0 +1,2 @@
+2026-05-15 18:52:33 [DEBUG] common.http_client: Request: GET http://localhost:8088/api/categories/99999 | params=None | json=None
+2026-05-15 18:52:33 [DEBUG] common.http_client: Response: 200  | elapsed=11ms | body={"code":404,"message":"分类不存在","timestamp":1778842353405}

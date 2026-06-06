@@ -1,0 +1,8 @@
+2026-05-15 17:10:46 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_目前显示具有电影可是.', 'content': '<p>看到一些操作经营工作过程.密码阅读一般中心.觉得详细软件只是.影响孩子部分管理状态这么.法律类别相关信息新闻注意用户部门.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+2026-05-15 17:10:46 [DEBUG] common.http_client: Response: 200  | elapsed=15ms | body={"code":200,"message":"创建成功","data":{"id":162,"title":"测试新闻_目前显示具有电影可是.","content":"<p>看到一些操作经营工作过程.密码阅读一般中心.觉得详细软件只是.影响孩子部分管理状态这么.法律类别相关信息新闻注意用户部门.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-15T17:10:46.9059783","updateTime":"2026-05-15T17:10:46.9059783"},"timestamp":1778836246911}
+2026-05-15 17:10:46 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/162/submit | params=None | json=None
+2026-05-15 17:10:46 [DEBUG] common.http_client: Response: 200  | elapsed=14ms | body={"code":200,"message":"已提交审核","timestamp":1778836246925}
+2026-05-15 17:10:46 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/162/approve | params=None | json=None
+2026-05-15 17:10:46 [DEBUG] common.http_client: Response: 200  | elapsed=14ms | body={"code":200,"message":"审核通过","timestamp":1778836246940}
+2026-05-15 17:10:46 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/162/publish | params=None | json=None
+2026-05-15 17:10:46 [DEBUG] common.http_client: Response: 200  | elapsed=14ms | body={"code":200,"message":"已发布","timestamp":1778836246955}

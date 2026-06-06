@@ -1,0 +1,8 @@
+2026-05-15 19:31:50 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/categories | params=None | json={'name': 'Parent_zv82', 'description': 'Description for Parent_zv82', 'parentId': 0, 'sortOrder': 0, 'status': 1}
+2026-05-15 19:31:50 [DEBUG] common.http_client: Response: 200  | elapsed=14ms | body={"code":200,"message":"创建成功","data":{"id":10,"name":"Parent_zv82","description":"Description for Parent_zv82","parentId":0,"sortOrder":0,"status":1,"createTime":"2026-05-15T19:31:50.9139301"},"timestamp":1778844710917}
+2026-05-15 19:31:50 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/categories | params=None | json={'name': 'Child_zi8m', 'description': 'Description for Child_zi8m', 'parentId': 10, 'sortOrder': 0, 'status': 1}
+2026-05-15 19:31:50 [DEBUG] common.http_client: Response: 200  | elapsed=13ms | body={"code":200,"message":"创建成功","data":{"id":11,"name":"Child_zi8m","description":"Description for Child_zi8m","parentId":10,"sortOrder":0,"status":1,"createTime":"2026-05-15T19:31:50.9279359"},"timestamp":1778844710931}
+2026-05-15 19:31:50 [DEBUG] common.http_client: Request: DELETE http://localhost:8088/api/categories/10 | params=None | json=None
+2026-05-15 19:31:50 [DEBUG] common.http_client: Response: 200  | elapsed=14ms | body={"code":200,"message":"删除成功","timestamp":1778844710948}
+2026-05-15 19:31:50 [DEBUG] common.http_client: Request: DELETE http://localhost:8088/api/categories/11 | params=None | json=None
+2026-05-15 19:31:50 [DEBUG] common.http_client: Response: 200  | elapsed=13ms | body={"code":200,"message":"删除成功","timestamp":1778844710962}

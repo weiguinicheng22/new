@@ -1,0 +1,2 @@
+2026-05-15 16:58:11 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_登录希望行业电影.', 'content': '<p>通过不能质量.软件一直标题以及.朋友电影他们看到语言.环境到了是一那些.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+2026-05-15 16:58:11 [DEBUG] common.http_client: Response: 403  | elapsed=3ms | body=

@@ -1,0 +1,6 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_在线免费其中.', 'content': '<p>质量任何帖子为什可是.美国国家发布只要还有人民.音乐我的地方留言一些你的.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=17ms | body={"code":200,"message":"创建成功","data":{"id":75,"title":"测试新闻_在线免费其中.","content":"<p>质量任何帖子为什可是.美国国家发布只要还有人民.音乐我的地方留言一些你的.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-16T22:24:36.4127699","updateTime":"2026-05-16T22:24:36.4127699"},"timestamp":1778941476418}
+DEBUG    common.http_client:http_client.py:41 Request: DELETE http://localhost:8088/api/news/75 | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=15ms | body={"code":200,"message":"删除成功","timestamp":1778941476434}
+DEBUG    common.http_client:http_client.py:41 Request: DELETE http://localhost:8088/api/news/75 | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=13ms | body={"code":404,"message":"新闻不存在","timestamp":1778941476458}

@@ -1,0 +1,2 @@
+2026-05-15 17:10:14 [DEBUG] common.http_client: Request: GET http://localhost:8088/api/news | params={'page': 999, 'pageSize': 10} | json=None
+2026-05-15 17:10:14 [DEBUG] common.http_client: Response: 200  | elapsed=12ms | body={"code":200,"message":"success","data":{"records":[],"total":127,"page":999,"pageSize":10,"pages":13},"timestamp":1778836214981}

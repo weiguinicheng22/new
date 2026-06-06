@@ -1,0 +1,2 @@
+2026-05-15 18:50:14 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/auth/refresh | params=None | json={'refreshToken': 'fake_refresh_token_12345'}
+2026-05-15 18:50:14 [DEBUG] common.http_client: Response: 200  | elapsed=10ms | body={"code":401,"message":"TOKEN_EXPIRED","timestamp":1778842214206}

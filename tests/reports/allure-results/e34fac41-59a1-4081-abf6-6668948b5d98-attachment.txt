@@ -1,0 +1,1 @@
+DEBUG    common.http_client:http_client.py:41 Request: GET http://localhost:8088/api/categories | params={'page': 1, 'pageSize': 0} | json=None

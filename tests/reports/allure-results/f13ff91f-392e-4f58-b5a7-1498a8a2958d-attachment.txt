@@ -1,0 +1,4 @@
+2026-05-15 17:00:21 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/users | params=None | json={'username': 'test_user_fyfzkl', 'password': 'test123456', 'nickname': 'test_user_fyfzkl', 'email': 'test_user_fyfzkl@test.com', 'phone': '13800000001', 'status': 1, 'roleIds': []}
+2026-05-15 17:00:21 [DEBUG] common.http_client: Response: 200  | elapsed=126ms | body={"code":200,"message":"创建成功","data":{"id":23,"username":"test_user_fyfzkl","nickname":"test_user_fyfzkl","email":"test_user_fyfzkl@test.com","phone":"13800000001","status":1,"roles":["viewer"],"roleIds":[3],"createTime":"2026-05-15T17:00:21.9247108","updateTime":"2026-05-15T17:00:21.9247108"},"timestamp":1778835621933}
+2026-05-15 17:00:21 [DEBUG] common.http_client: Request: DELETE http://localhost:8088/api/users/23 | params=None | json=None
+2026-05-15 17:00:21 [DEBUG] common.http_client: Response: 200  | elapsed=14ms | body={"code":200,"message":"删除成功","timestamp":1778835621947}

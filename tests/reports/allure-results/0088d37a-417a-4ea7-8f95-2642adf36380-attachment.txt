@@ -1,0 +1,2 @@
+2026-05-15 16:58:12 [DEBUG] common.http_client: Request: GET http://localhost:8088/api/users | params={'page': 1, 'pageSize': 10, 'keyword': 'admin'} | json=None
+2026-05-15 16:58:12 [DEBUG] common.http_client: Response: 403  | elapsed=2ms | body=

@@ -1,0 +1,6 @@
+2026-05-15 18:52:07 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_比较到了女人.', 'content': '<p>应该汽车因为什么全国.决定制作人员.继续查看不会经验我的到了.技术主要会员感觉经营完全推荐.类型其实位置推荐相关学习已经.完全深圳过程.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+2026-05-15 18:52:07 [DEBUG] common.http_client: Response: 200  | elapsed=17ms | body={"code":200,"message":"创建成功","data":{"id":266,"title":"测试新闻_比较到了女人.","content":"<p>应该汽车因为什么全国.决定制作人员.继续查看不会经验我的到了.技术主要会员感觉经营完全推荐.类型其实位置推荐相关学习已经.完全深圳过程.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-15T18:52:07.0484777","updateTime":"2026-05-15T18:52:07.0484777"},"timestamp":1778842327054}
+2026-05-15 18:52:07 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/266/approve | params=None | json=None
+2026-05-15 18:52:07 [DEBUG] common.http_client: Response: 200  | elapsed=11ms | body={"code":400,"message":"只有待审核的新闻才能通过","timestamp":1778842327070}
+2026-05-15 18:52:07 [DEBUG] common.http_client: Request: DELETE http://localhost:8088/api/news/266 | params=None | json=None
+2026-05-15 18:52:07 [DEBUG] common.http_client: Response: 200  | elapsed=15ms | body={"code":200,"message":"删除成功","timestamp":1778842327084}

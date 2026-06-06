@@ -1,0 +1,2 @@
+2026-05-15 17:10:08 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/auth/register | params=None | json={'username': 'admin', 'password': 'test123456', 'nickname': 'admin', 'email': 'admin@test.com', 'phone': '13800000001'}
+2026-05-15 17:10:08 [DEBUG] common.http_client: Response: 200  | elapsed=9ms | body={"code":409,"message":"用户名已存在","timestamp":1778836208735}

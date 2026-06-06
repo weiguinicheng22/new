@@ -1,0 +1,2 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/users | params=None | json={'username': 'test_user_zdgepj', 'password': 'test123456', 'nickname': 'test_user_zdgepj', 'email': 'test_user_zdgepj@test.com', 'phone': '13800000001', 'status': 1, 'roleIds': []}
+DEBUG    common.http_client:http_client.py:47 Response: 403  | elapsed=5ms | body={"code":403,"message":"权限不足","timestamp":1778836216204}

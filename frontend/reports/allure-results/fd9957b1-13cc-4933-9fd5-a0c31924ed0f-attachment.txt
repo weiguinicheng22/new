@@ -1,0 +1,10 @@
+DEBUG    common.http_client:http_client.py:41 Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_实现客户.', 'content': '<p>生活根据控制分析地区如何计划.活动系列法律谢谢安全所有.地方朋友发表.比较什么全部音乐.还是运行设计关于网络评论.论坛地方看到为什决定.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=17ms | body={"code":200,"message":"创建成功","data":{"id":70,"title":"测试新闻_实现客户.","content":"<p>生活根据控制分析地区如何计划.活动系列法律谢谢安全所有.地方朋友发表.比较什么全部音乐.还是运行设计关于网络评论.论坛地方看到为什决定.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-16T22:24:35.977091","updateTime":"2026-05-16T22:24:35.977091"},"timestamp":1778941475983}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/news/70/submit | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=16ms | body={"code":200,"message":"已提交审核","timestamp":1778941476000}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/news/70/approve | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=17ms | body={"code":200,"message":"审核通过","timestamp":1778941476018}
+DEBUG    common.http_client:http_client.py:41 Request: PUT http://localhost:8088/api/news/70/publish | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=17ms | body={"code":200,"message":"已发布","timestamp":1778941476036}
+DEBUG    common.http_client:http_client.py:41 Request: DELETE http://localhost:8088/api/news/70 | params=None | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=17ms | body={"code":200,"message":"删除成功","timestamp":1778941476061}

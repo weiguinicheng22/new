@@ -1,0 +1,2 @@
+2026-05-15 16:57:28 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/auth/register | params=None | json={'username': 'test_user_59xfk6', 'password': 'test123456', 'nickname': 'test_user_59xfk6', 'email': 'test_user_59xfk6@test.com', 'phone': '13800000001'}
+2026-05-15 16:57:28 [DEBUG] common.http_client: Response: 200  | elapsed=136ms | body={"code":200,"message":"注册成功","timestamp":1778835448712}

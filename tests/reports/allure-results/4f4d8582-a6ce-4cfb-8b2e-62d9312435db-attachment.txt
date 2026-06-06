@@ -1,0 +1,10 @@
+2026-05-15 19:31:56 [DEBUG] common.http_client: Request: POST http://localhost:8088/api/news | params=None | json={'title': '测试新闻_中国北京这是.', 'content': '<p>等级更多当前.孩子其中一起欢迎.服务这里由于时候管理.国际国家发展关系主要进行时候.状态就是觉得美国.方式对于参加上海会员社会这些.</p>', 'summary': 'Summary', 'categoryId': 1, 'status': 'draft', 'coverUrl': None, 'isTop': False}
+2026-05-15 19:31:56 [DEBUG] common.http_client: Response: 200  | elapsed=15ms | body={"code":200,"message":"创建成功","data":{"id":24,"title":"测试新闻_中国北京这是.","content":"<p>等级更多当前.孩子其中一起欢迎.服务这里由于时候管理.国际国家发展关系主要进行时候.状态就是觉得美国.方式对于参加上海会员社会这些.</p>","summary":"Summary","categoryId":1,"categoryName":"科技","authorId":1,"authorName":"UpdatedAdmin","status":"draft","viewCount":0,"isTop":0,"createTime":"2026-05-15T19:31:56.2236899","updateTime":"2026-05-15T19:31:56.2236899"},"timestamp":1778844716228}
+2026-05-15 19:31:56 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/24/submit | params=None | json=None
+2026-05-15 19:31:56 [DEBUG] common.http_client: Response: 200  | elapsed=15ms | body={"code":200,"message":"已提交审核","timestamp":1778844716242}
+2026-05-15 19:31:56 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/24/approve | params=None | json=None
+2026-05-15 19:31:56 [DEBUG] common.http_client: Response: 200  | elapsed=15ms | body={"code":200,"message":"审核通过","timestamp":1778844716259}
+2026-05-15 19:31:56 [DEBUG] common.http_client: Request: PUT http://localhost:8088/api/news/24/publish | params=None | json=None
+2026-05-15 19:31:56 [DEBUG] common.http_client: Response: 200  | elapsed=14ms | body={"code":200,"message":"已发布","timestamp":1778844716274}
+2026-05-15 19:31:56 [DEBUG] common.http_client: Request: DELETE http://localhost:8088/api/news/24 | params=None | json=None
+2026-05-15 19:31:56 [DEBUG] common.http_client: Response: 200  | elapsed=14ms | body={"code":200,"message":"删除成功","timestamp":1778844716290}

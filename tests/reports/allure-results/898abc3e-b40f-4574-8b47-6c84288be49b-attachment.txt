@@ -1,0 +1,2 @@
+DEBUG    common.http_client:http_client.py:41 Request: GET http://localhost:8088/api/users | params={'page': 999, 'pageSize': 10} | json=None
+DEBUG    common.http_client:http_client.py:47 Response: 200  | elapsed=12ms | body={"code":200,"message":"success","data":{"records":[],"total":54,"page":999,"pageSize":10,"pages":6},"timestamp":1778841186253}
